@@ -105,6 +105,10 @@ android {
             proguardFiles getDefaultProguardFile("proguard-android.txt"), "proguard-rules.pro"
         }
     }
+
+    aaptOptions {
+        noCompress "tflite"
+    }
 }
 
 dependencies {
@@ -116,4 +120,6 @@ dependencies {
     } else {
         implementation jscFlavor
     }
+
+    implementation("org.tensorflow:tensorflow-lite:2.14.0")
 }
